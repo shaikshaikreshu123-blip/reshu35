@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ChronoGlow - Smart Digital Clock</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Moving Clouds -->
+
+    <div class="cloud cloud1">☁️</div>
+    <div class="cloud cloud2">☁️</div>
+    <div class="cloud cloud3">☁️</div>
+    <div class="cloud cloud4">☁️</div>
+
+    <!-- Main Clock -->
+
+    <div class="clock-container">
+
+        <h2 id="greeting">Good Morning!</h2>
+
+        <h1>ChronoGlow</h1>
+
+        <p class="subtitle">Your Smart Digital Clock</p>
+
+        <!-- Time -->
+
+        <div class="clock-box">
+
+            <div id="clock">00:00:00</div>
+
+            <div id="ampm">AM</div>
+
+        </div>
+
+        <!-- Date and Day -->
+
+        <h3 id="day">Monday</h3>
+
+        <p id="date"></p>
+
+        <!-- Theme Button -->
+
+        <button onclick="changeTheme()" id="themeBtn">
+            🌙 Change Theme
+        </button>
+
+        <p class="footer">✨ Every Second Matters ✨</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

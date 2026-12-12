@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #89f7fe,
+        #66a6ff,
+        #a18cd1,
+        #fbc2eb
+    );
+
+    background-size: 400% 400%;
+
+    animation: skyAnimation 12s ease infinite;
+
+}
+
+/* Background Animation */
+
+@keyframes skyAnimation {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+/* Cloud Design */
+
+.cloud {
+
+    position: fixed;
+
+    font-size: 70px;
+
+    opacity: 0.8;
+
+    z-index: 0;
+
+    pointer-events: none;
+
+    animation: moveCloud 25s linear infinite;
+
+}
+
+.cloud1 {
+
+    top: 10%;
+
+    left: -100px;
+
+}
+
+.cloud2 {
+
+    top: 30%;
+
+    left: -200px;
+
+    font-size: 100px;
+
+    animation-delay: 5s;
+
+}
+
+.cloud3 {
+
+    top: 70%;
+
+    left: -150px;
+
+    font-size: 60px;
+
+    animation-delay: 10s;
+
+}
+
+.cloud4 {
+
+    top: 85%;
+
+    left: -200px;
+
+    font-size: 80px;
+
+    animation-delay: 15s;
+
+}
+
+/* Cloud Moving Animation */
+
+@keyframes moveCloud {
+
+    from {
+
+        transform: translateX(0);
+
+    }
+
+    to {
+
+        transform: translateX(120vw);
+
+    }
+
+}
+
+/* Clock Container */
+
+.clock-container {
+
+    position: relative;
+
+    z-index: 2;
+
+    width: 450px;
+
+    padding: 45px 25px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    border: 1px solid rgba(255, 255, 255, 0.4);
+
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+
+    color: white;
+
+}
+
+/* Greeting */
+
+#greeting {
+
+    color: white;
+
+    margin-bottom: 15px;
+
+    font-size: 24px;
+
+}
+
+/* Heading */
+
+h1 {
+
+    font-size: 35px;
+
+    letter-spacing: 3px;
+
+}
+
+.subtitle {
+
+    margin-top: 10px;
+
+    color: white;
+
+}
+
+/* Clock */
+
+.clock-box {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin: 35px 0;
+
+}
+
+#clock {
+
+    font-size: 55px;
+
+    font-weight: bold;
+
+    color: white;
+
+    text-shadow: 0 0 15px #66a6ff;
+
+}
+
+#ampm {
+
+    font-size: 18px;
+
+    margin-left: 10px;
+
+}
+
+/* Date */
+
+#day {
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+
+}
+
+#date {
+
+    font-size: 18px;
+
+}
+
+/* Button */
+
+button {
+
+    margin-top: 30px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: white;
+
+    color: #7654a5;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    transform: scale(1.08);
+
+    box-shadow: 0 0 15px white;
+
+}
+
+/* Footer */
+
+.footer {
+
+    margin-top: 30px;
+
+    font-size: 14px;
+
+}
+
+/* Light Mode */
+
+body.light-mode {
+
+    background: linear-gradient(
+        135deg,
+        #f6d365,
+        #fda085
+    );
+
+}
+
+.light-mode .clock-container {
+
+    background: rgba(255, 255, 255, 0.65);
+
+    color: #333;
+
+}
+
+.light-mode #clock,
+.light-mode #ampm,
+.light-mode #date,
+.light-mode #day,
+.light-mode #greeting,
+.light-mode .subtitle,
+.light-mode .footer {
+
+    color: #333;
+
+    text-shadow: none;
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+
+    .clock-container {
+
+        width: 90%;
+
+        padding: 30px 15px;
+
+    }
+
+    #clock {
+
+        font-size: 40px;
+
+    }
+
+    h1 {
+
+        font-size: 28px;
+
+    }
+
+}

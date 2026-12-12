@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #141e30,
+        #243b55,
+        #42275a
+    );
+
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+
+    transition: 0.5s;
+}
+
+@keyframes gradientMove {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+.clock-container {
+
+    width: 450px;
+    padding: 45px 25px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.10);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+    color: white;
+
+}
+
+#greeting {
+
+    color: #00ffcc;
+    margin-bottom: 15px;
+    font-size: 24px;
+
+}
+
+h1 {
+
+    font-size: 35px;
+    letter-spacing: 3px;
+
+}
+
+.subtitle {
+
+    margin-top: 10px;
+    color: #cccccc;
+
+}
+
+.clock-box {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 35px 0;
+
+}
+
+#clock {
+
+    font-size: 55px;
+    font-weight: bold;
+
+    color: #00ffcc;
+
+    text-shadow: 0 0 15px #00ffcc;
+
+}
+
+#ampm {
+
+    font-size: 18px;
+    margin-left: 10px;
+    color: white;
+
+}
+
+#day {
+
+    font-size: 25px;
+    margin-bottom: 10px;
+
+}
+
+#date {
+
+    font-size: 18px;
+    color: #dddddd;
+
+}
+
+button {
+
+    margin-top: 30px;
+
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 25px;
+
+    background: #00ffcc;
+
+    color: #141e30;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+button:hover {
+
+    transform: scale(1.08);
+
+    box-shadow: 0 0 15px #00ffcc;
+
+}
+
+.footer {
+
+    margin-top: 30px;
+    color: #cccccc;
+    font-size: 14px;
+
+}
+
+/* Light Mode */
+
+body.light-mode {
+
+    background: linear-gradient(
+        135deg,
+        #f6d365,
+        #fda085
+    );
+
+}
+
+.light-mode .clock-container {
+
+    background: rgba(255, 255, 255, 0.65);
+    color: #222;
+
+}
+
+.light-mode #clock {
+
+    color: #5b21b6;
+    text-shadow: none;
+
+}
+
+.light-mode #ampm,
+.light-mode #date,
+.light-mode .subtitle,
+.light-mode .footer {
+
+    color: #333;
+
+}
+
+.light-mode button {
+
+    background: #5b21b6;
+    color: white;
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 500px) {
+
+    .clock-container {
+        width: 90%;
+        padding: 30px 15px;
+    }
+
+    #clock {
+        font-size: 40px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+}
